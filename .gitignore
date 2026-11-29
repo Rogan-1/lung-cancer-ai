@@ -1,0 +1,20 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Dataset
+dataset/
+*.dcm
+
+# Model files
+*.h5
+*.keras
+*.pkl
+
+# Temporary files
+.ipynb_checkpoints/
+*.log
+
+# Environment variables
+.env
